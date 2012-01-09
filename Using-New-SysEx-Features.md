@@ -11,6 +11,7 @@ The following examples are in VB.net, but should easily be converted to C#.
     midiOutput.SendSysEx(New Byte() {&HF0, &H7E, &H0, &H6, &H1, &HF7})
 
 **Recieve a SysEx Message**
+
 Please note the additional argument in the Open method. Boolean value to enable MIDI Long Message handling. If left blank (backward compatibility) the default is FALSE.
 
     Public midiInput As Midi.InputDevice
