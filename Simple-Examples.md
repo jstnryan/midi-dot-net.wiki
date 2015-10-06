@@ -25,7 +25,7 @@ This snippet opens the first MIDI input device, registers a NoteOn event listene
     ...
 
 #Input, Output, and Scheduling
-This class implements a simple [arpeggiator](http://en.wikipedia.org/wiki/Arpeggiator). It listens to an input device, and for each note played, it plays the [major third](https://en.wikipedia.org/wiki/Major_third) one beat later, and the [perfect fifth](http://en.wikipedia.org/wiki/Perfect_fifth) two beats later. The effect is an arpeggiated major triad chord. Time-delayed behavior like this is easy to implement with Clock's scheduler. (For a full example, see Example04.cs).
+This class implements a simple [arpeggiator](http://en.wikipedia.org/wiki/Arpeggiator). It listens to an input device, and for each note played, it plays the [major third](https://en.wikipedia.org/wiki/Major_third) one beat later, and the [perfect fifth](http://en.wikipedia.org/wiki/Perfect_fifth) two beats later. The effect is an arpeggiated major triad chord. Time-delayed behavior like this is easy to implement with [Clock](https://github.com/jstnryan/midi-dot-net/blob/master/Midi/Clock.cs)'s scheduler. (For a full example, see Example04.cs).
 
     class Arpeggiator {
         public Arpeggiator(InputDevice inputDevice, OutputDevice outputDevice, Clock clock) {
