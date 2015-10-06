@@ -4,11 +4,13 @@ This page gives some simple code snippets to give you a sense of how the midi-do
 #Output
 This snippet opens the first MIDI output device, sends a note On event, and then bends the pitch down. See Example02.cs for a more complete example.
 
-`OutputDevice outputDevice = OutputDevice.InstalledDevices[0];`
-`outputDevice.Open();`
-`outputDevice.SendNoteOn(Channel.Channel1, Pitch.C4, 80);  // Middle C, velocity 80`
-`outputDevice.SendPitchBend(Channel.Channel1, 7000);  // 8192 is centered, so 7000 is bent down`
-`...`
+`
+OutputDevice outputDevice = OutputDevice.InstalledDevices[0];`
+outputDevice.Open();`
+outputDevice.SendNoteOn(Channel.Channel1, Pitch.C4, 80);  // Middle C, velocity 80`
+outputDevice.SendPitchBend(Channel.Channel1, 7000);  // 8192 is centered, so 7000 is bent down`
+...
+`
 
 #Input
 This snippet opens the first MIDI input device, registers a NoteOn event listener, and then prints the names of notes played until a key on the computer keyboard is pressed.
