@@ -1,5 +1,5 @@
 # Introduction
-This page gives some simple code snippets to give you a sense of how the midi-dot-net API works. For fuller, working examples see the demo program in the source distribution.
+This page gives some simple code snippets to give you a sense of how the midi-dot-net API works. For more complete, working examples see the demo program in the source distribution.
 
 #Output
 This snippet opens the first MIDI output device, sends a note On event, and then bends the pitch down. See Example02.cs for a more complete example.
@@ -25,7 +25,7 @@ This snippet opens the first MIDI input device, registers a NoteOn event listene
     ...
 
 #Input, Output, and Scheduling
-This class implements a simple arpeggiator. It listens to an input device, and for each note played, it plays the major third one beat later, and the perfect fifth two beats later. The effect is an arpeggiated major triad chord. Time-delayed behavior like this is easy to implement with Clock's scheduler. (For a full example, see Example04.cs).
+This class implements a simple [arpeggiator](http://en.wikipedia.org/wiki/Arpeggiator). It listens to an input device, and for each note played, it plays the [major third](https://en.wikipedia.org/wiki/Major_third) one beat later, and the [perfect fifth](http://en.wikipedia.org/wiki/Perfect_fifth) two beats later. The effect is an arpeggiated major triad chord. Time-delayed behavior like this is easy to implement with Clock's scheduler. (For a full example, see Example04.cs).
 
     class Arpeggiator {
         public Arpeggiator(InputDevice inputDevice, OutputDevice outputDevice, Clock clock) {
