@@ -8,7 +8,7 @@ Please refer to the original project's documentation for information on using th
 
     Midi.OutputDevice midiOutput;
 
-    midiOutput = OutputDevice.InstalledDevices.Item[0];
+    midiOutput = OutputDevice.InstalledDevices[0];
     midiOutput.Open();
     midiOutput.SendSysEx(new byte[] {0xF0, 0x7E, 0x0, 0x6, 0x1, 0xF7});
 
@@ -28,13 +28,13 @@ Please note the additional argument in the Open method. Boolean value to enable 
 
     Midi.InputDevice midiInput;
     
-    midiInput = InputDevice.InstalledDevices.Item[0];
+    midiInput = InputDevice.InstalledDevices[0];
     midiInput.Open();
     midiInput.StartReceiving(null, true);
-    midiInput.SysEx += new System.EventHandler(this.ReceiveSysex);
+    midiInput.SysEx += ReceiveSysex;
     
-    public void ReceiveSysex(Midi.SysExMessage message) {
-        byte[] incomingSysExMessage = msg.Data;
+    public static void ReceiveSysex(Midi.SysExMessage message) {
+        byte[] incomingSysExMessage = messsage.Data;
     }
 
 **VB.NET:**
