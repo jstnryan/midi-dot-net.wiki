@@ -47,7 +47,7 @@ Please note the additional argument in the Open method. Boolean value to enable 
     AddHandler midiInput.SysEx, AddressOf ReceiveSysex
 
     Public Sub ReceiveSysex(ByVal message As Midi.SysExMessage)
-        Dim incomingSysExMessage As Byte() = msg.Data
+        Dim incomingSysExMessage As Byte() = message.Data
     End Sub
 
 You may also let VB take care setting up the event handler for you:
@@ -59,5 +59,5 @@ You may also let VB take care setting up the event handler for you:
     midiInput.StartReceiving(Nothing, True)
 
     Public Sub ReceiveSysex(ByVal message As Midi.SysExMessage) Handles midiInput.SysEx
-        Dim incomingSysExMessage As Byte() = msg.Data
+        Dim incomingSysExMessage As Byte() = message.Data
     End Sub
