@@ -10,7 +10,7 @@ Please refer to the original project's documentation for information on using th
 
     midiOutput = OutputDevice.InstalledDevices[0];
     midiOutput.Open();
-    midiOutput.SendSysEx(new byte[] {0xF0, 0x7E, 0x0, 0x6, 0x1, 0xF7});
+    midiOutput.SendSysEx(new byte[] {0xF0, 0x7E, 0x7F, 0x6, 0x1, 0xF7});
 
 **VB.NET:**
 
@@ -18,7 +18,7 @@ Please refer to the original project's documentation for information on using th
 
     midiOutput = OutputDevice.InstalledDevices.Item(0)
     midiOutput.Open()
-    midiOutput.SendSysEx(New Byte() {&HF0, &H7E, &H0, &H6, &H1, &HF7})
+    midiOutput.SendSysEx(New Byte() {&HF0, &H7E, &H7F, &H6, &H1, &HF7})
 
 ## Recieve SysEx Messages
 
