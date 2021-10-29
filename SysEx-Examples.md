@@ -34,7 +34,7 @@ Please note the additional argument in the Open method. Boolean value to enable 
     midiInput.SysEx += ReceiveSysex;
     
     public static void ReceiveSysex(Midi.SysExMessage message) {
-        byte[] incomingSysExMessage = messsage.Data;
+        byte[] incomingSysExMessage = message.Data;
     }
 
 **VB.NET:**
