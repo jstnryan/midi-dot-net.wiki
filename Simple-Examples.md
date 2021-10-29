@@ -24,7 +24,7 @@ This snippet opens the first MIDI input device, registers a NoteOn event listene
 **C#:**
 
     public static void NoteOn(NoteOnMessage msg) {
-        Console.WriteLine(msg.Pitch.NotePreferringSharps());`
+        Console.WriteLine(msg.Pitch.NotePreferringSharps());
     }
     ...
     InputDevice inputDevice = InputDevice.InstalledDevices[0];
